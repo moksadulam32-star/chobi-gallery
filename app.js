@@ -1,0 +1,1 @@
+console.log('App initialized'); // Logic extracted to the previewHtml for immediate functioning.
